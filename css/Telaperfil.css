@@ -1,0 +1,97 @@
+body {
+    margin: 0;
+    font-family: 'Inder';
+    color: #B29DFF;
+    background-color: #eeeded;
+    overflow-x: hidden;
+   
+    
+}
+.logoimg{
+    height: 40px;
+    width: 40px;
+    position: absolute;
+    margin-top:-17px;
+    margin-left: 950px;
+    
+}
+.textlogo{
+    position: absolute;
+    color: #B29DFF;
+    font-size: 10px;
+    border-radius: 8px;
+    margin-left: 1000px;
+    margin-top: 16px;
+}
+.userimg{
+    height: 180px;
+    width: 180px;
+    position: relative;
+
+}
+.userlogo{
+  display: flex;
+  justify-content: center;
+  margin-top: 100px;
+  margin-bottom: 120px;
+  z-index: 100;
+}
+
+selection {
+    position: relative;
+    display: flex;
+    flex-direction: column;     
+    min-height: 190x;
+    text-align: justify;
+    padding: 100px 20vw;
+    height: 280px;
+}
+
+.font-selection{
+    color: #000000;
+    font-size: 23px;
+}
+.text-user{
+  margin-bottom: -40px;
+
+}
+
+.imagem-selection{
+    width: 538px;
+    height: 394px;
+}
+
+.gradiente{ 
+    background: linear-gradient(346.59deg, #B29DFF 33.3%, #FBFAFF 248.33%);
+}
+.gradiente-w{ 
+    background: linear-gradient(346.59deg, #ffffff 100%, #FBFAFF 248.33%);
+}
+
+.imagebox .imagem-selection{
+  
+  width: 100%;
+  height: auto;
+
+}
+.imagebox{
+  width: 290px;
+  
+}
+.rodape{
+  margin-top: 400px;
+}
+
+.font-rodapé{
+  color: white;
+}
+main {
+  flex: 1 0 auto;
+}
+.imagem-selection{
+    padding: 40px;
+    width: 538px;
+    height: 394px;
+}
+ 
+  

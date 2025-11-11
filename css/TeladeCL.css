@@ -1,0 +1,284 @@
+body {
+    margin: 0;
+    font-family: 'Inder';
+    color: #B29DFF;
+    background-color: #F4F2F2;
+    overflow-x: hidden;
+}
+
+
+
+.logoimg{
+    height: 40px;
+    width: 40px;
+    position: absolute;
+    margin-top:-17px;
+    
+}
+.textlogo{
+    position: absolute;
+    color: #B29DFF;
+    font-size: 10px;
+    border-radius: 8px;
+    margin-left: 50px;
+    margin-top: 16px;
+}
+.userimg{
+    height: 40px;
+    width: 40px;
+    margin-top: 11px;
+}
+
+selection {
+    position: relative;
+    display: flex;
+    flex-direction: column;     
+    min-height: 190x;
+    padding: 100px 20vw;
+    text-align: justify;
+}
+
+.font-selection{
+    color: white;
+    font-size: 23px;
+}
+
+.imagem-selection{
+    width: 538px;
+    height: 394px;
+}
+
+.gradiente{ 
+    background: linear-gradient(346.59deg, #B29DFF 37.82%, #FBFAFF 248.33%);
+}
+.wave {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+} 
+.wave svg {
+    position: relative;
+    display: block;
+    width: calc(150% + 1.3px);
+    height: 185px;
+}  
+.wave .shape-fill {
+    Fill: #B29DFF;  
+}
+.iconsPI{
+  width: 109px;
+  height: 108px;
+  margin: auto;
+  display: block;
+}
+.icontext{
+  text-align: center;
+  color: #555555;
+}
+.iconsLinks{
+  height: 10em;
+  display: flex;
+  align-items: center;
+  text-align: center;
+}
+.font-rodapé{
+  color: white;
+}
+main {
+  flex: 1 0 auto;
+}
+.imagem-selection{
+    padding: 40px;
+    width: 538px;
+    height: 394px;
+}
+
+/*ondinha*/
+.ondinha{
+  width: 767px;
+  height: 259px;
+  margin-left: -500px;
+  margin-bottom: -350px
+
+  
+}
+.ondinha2{
+  width: 875px;
+  height: 259px;
+  
+  margin-bottom: -550px;
+  margin-left: 280px;
+ 
+}
+
+/*formulario*/
+:root {
+    --primary-color: #B29DFF;
+    --bg-color: #000000;
+    --text-color: #606060;
+    --light-color: rgba(255, 255, 255, 0.04);
+}
+
+* {
+    margin: column padding: 0; 
+    box-sizing: border-box;
+}
+
+html {
+    font-family: "Inder", sans-serif;
+    height: 100%;
+}
+
+body {
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    background-color: #ffffff;
+    color: #606060;
+}
+
+.form-entrar{
+
+   width: 100%;
+   max-width:500px;
+
+   margin: 32px ´auto´;
+   padding: 32px 64px;
+
+   display: flex;
+   flex-direction: column;
+   empty-cells: unset;
+ }
+
+
+div.input {
+    margin-bottom: 24px;
+    position: relative;
+}
+
+input,
+button {
+   
+    -moz-appearance: none;
+    -webkit-appearance: none;
+    appearance: none;
+
+   
+    width: 100%;
+
+    padding: 16px 0;
+
+    border:none;
+    border-bottom: 1px solid var(--primary-color) !important;
+
+    background-color: transparent;
+
+    outline: none;
+
+    
+    color: var(--text-color);
+    font-size: 1em;
+
+}
+
+button {
+    margin-top: 16px;
+    background-color: var(--primary-color);
+    font-weight: bold;
+}
+#button{
+  margin-bottom: 20px ;
+}
+#button1{
+  margin-bottom: 40px ;
+}
+input ~ label {
+    position: absolute;
+    top: 16px;
+    left: 0;
+
+    color: #606060 ;
+
+    transition: .4s;
+}
+
+input:focus ~ label,
+input:valid ~ label {
+    transform: translateY(-24px);
+    font-size: 0.8em;
+    letter-spacing: 0.1em;
+    color: var(--text-color) !important;
+}
+
+.box{
+  
+   width: 500px;
+   background: #e3e3e3 ;
+   margin: 0 auto;
+   margin-left: -372px;
+   margin-bottom: 200px;
+   margin-top: 80px;
+}
+.box1{
+  
+   width: 500px; 
+     height: 560px; 
+     background: #e3e3e3 ; 
+     margin: 0 auto; 
+     margin-left: -372px; 
+     margin-bottom: 200px; 
+     margin-top: 80px; 
+}
+.entrar{
+  margin-right: 10px;
+  margin-left: 30px;
+  margin-bottom: 40px;
+  
+}
+.criar{
+
+  margin-left: 10px;
+  margin-right: -12px;
+  margin-top: 40px;
+ 
+  
+}.entrar1{
+
+  margin-left: 65px;
+  margin-bottom: 40px;
+  
+}
+.criar1{
+
+  margin-left: 10px;
+  margin-right: -12px;
+  margin-top: 40px;
+ 
+ 
+  
+}
+
+.border-radius{
+  border-radius: 50px;
+
+
+
+}
+.erroInput{
+ --primary-color: #ff3352 ;
+  
+  
+}
+.error{
+  color: #ff3352; 
+  display: none;
+}
+.correctInput{
+   --primary-color: #3fa64b;
+  
+}

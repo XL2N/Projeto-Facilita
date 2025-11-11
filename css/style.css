@@ -1,0 +1,205 @@
+
+body {
+    margin: 0;
+    font-family: 'Inder';
+    color: #B29DFF;
+    background-color: #F4F2F2;
+    overflow-x: hidden;
+}
+.logoimg{
+    height: 40px;
+    width: 40px;
+    position: absolute;
+    margin-top:-17px;
+    
+}
+.textlogo{
+    position: absolute;
+    color: #B29DFF;
+    font-size: 10px;
+    border-radius: 8px;
+    margin-left: 50px;
+    margin-top: 16px;
+}
+.userimg{
+    height: 40px;
+    width: 40px;
+    margin-top: 11px;
+}
+
+selection {
+    position: relative;
+    display: flex;
+    flex-direction: column;     
+    min-height: 190x;
+    padding: 100px 20vw;
+    text-align: justify;
+}
+
+.font-selection{
+    color: white !important;
+    font-size: 23px;
+}
+
+.imagem-selection{
+    width: 538px;
+    height: 394px;
+}
+
+.gradiente{ 
+    background: linear-gradient(346.59deg, #B29DFF 37.82%, #FBFAFF 248.33%);
+}
+
+.wave {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+}
+    
+.wave svg {
+    position: relative;
+    display: block;
+    width: calc(150% + 1.3px);
+    height: 185px;
+}
+    
+.wave .shape-fill {
+    Fill: #B29DFF;  
+}
+
+.iconsPI{
+  width: 109px;
+  height: 108px;
+  margin: auto;
+  display: block;
+}
+
+.icontext{
+  text-align: center;
+  color: #555555;
+
+}
+.textTitulo{
+  color: #555555;
+}
+.textTitulo-gradiente{
+  color: white;
+}
+.btn-gerador {
+    background-color: white;
+    margin-top: 2px;
+    width: 150px;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    color:  #B29DFF;
+    font-weight: bold;
+    font-size: 16px;
+}
+.pGerador{
+    font-size: 16px;
+    color: #555555;
+}
+.iconsLinks{
+  height: 10em;
+  display: flex;
+  align-items: center;
+  text-align: center;
+}
+.font-rodapé{
+  color: white;
+}
+main {
+  flex: 1 0 auto;
+}
+.imagem-selection{
+    padding: 40px;
+    width: 538px;
+    height: 394px;
+}
+
+/* Ferramenta */
+
+.ferramenta-box {
+    width: 600px !important;
+    background-color: white !important;
+    border-radius: 10px !important;
+    margin: 0 auto !important;
+    padding: 20px !important;
+    margin-top: 50px !important;
+}
+.form {
+    background: #c4c4c4 !important;
+    margin-top: 5px !important;
+    width: 250px !important;
+    padding: 10px !important;
+    border-radius: 8px !important;
+    color: #606060 !important;
+}
+.btn-gerar {
+    background-color:  #B29DFF;
+    margin-top: 5px;
+    width: 90px;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+}
+.tudo {
+    background-color: white !important;
+    border-radius: 10px !important;
+    padding: 20px !important;
+}
+fieldset{
+  border: none !important;
+}
+input{
+  border: none !important;
+}
+
+/* Tipos */
+
+.estrututa {
+position: absolute;
+width: 922px;
+height: 308px;
+left: 151px;
+top: 595px;
+
+font-family: 'Inder';
+font-style: normal;
+font-weight: 400;
+font-size: 40px;
+line-height: 50px;
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #000000;
+
+  
+}
+
+.font-selection{
+  color: #000000;
+  font-size: 25px;
+  text-align:height;
+  align-items: center;
+  line-height: 50px;
+
+}
+.gradiente{ 
+    background: linear-gradient(346.59deg, #B29DFF 37.82%, #FBFAFF 248.33%);
+}
+.caixa{
+  border-radius: 5px;
+}
+.img{
+  align-items: center;
+  
+}
